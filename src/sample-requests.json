@@ -1,0 +1,137 @@
+[
+  {
+    "id": "req-01",
+    "title": "Fix VPN login timeout on macOS",
+    "requester": "Maya Lin",
+    "urgency": 9,
+    "priority": "high",
+    "status": "open",
+    "createdAt": "2026-12-06T14:10:00.000Z"
+  },
+  {
+    "id": "req-02",
+    "title": "Provision staging database read replica",
+    "requester": "Devon Brooks",
+    "urgency": 7,
+    "priority": "medium",
+    "status": "in-progress",
+    "createdAt": "2026-12-06T12:45:00.000Z"
+  },
+  {
+    "id": "req-03",
+    "title": "Reset MFA token for finance contractor",
+    "requester": "Priya Patel",
+    "urgency": 8,
+    "priority": "high",
+    "status": "open",
+    "createdAt": "2026-12-06T11:20:00.000Z"
+  },
+  {
+    "id": "req-04",
+    "title": "Update onboarding laptop checklist",
+    "requester": "Liam O'Connor",
+    "urgency": 3,
+    "priority": "low",
+    "status": "completed",
+    "createdAt": "2026-12-05T18:00:00.000Z"
+  },
+  {
+    "id": "req-05",
+    "title": "Investigate webhook retry queue backlog",
+    "requester": "Hannah Kim",
+    "urgency": 8,
+    "priority": "high",
+    "status": "in-progress",
+    "createdAt": "2026-12-05T16:30:00.000Z"
+  },
+  {
+    "id": "req-06",
+    "title": "Add SSO group mapping for design tools",
+    "requester": "Carlos Mendez",
+    "urgency": 5,
+    "priority": "medium",
+    "status": "open",
+    "createdAt": "2026-12-05T14:15:00.000Z"
+  },
+  {
+    "id": "req-07",
+    "title": "Rotate expired CI/CD deployment key",
+    "requester": "Maya Lin",
+    "urgency": 9,
+    "priority": "high",
+    "status": "completed",
+    "createdAt": "2026-12-05T10:05:00.000Z"
+  },
+  {
+    "id": "req-08",
+    "title": "Configure Slack alert channel for billing errors",
+    "requester": "Sofia Rossi",
+    "urgency": 6,
+    "priority": "medium",
+    "status": "open",
+    "createdAt": "2026-12-04T17:40:00.000Z"
+  },
+  {
+    "id": "req-09",
+    "title": "Clean up stale preview environments",
+    "requester": "Devon Brooks",
+    "urgency": 2,
+    "priority": "low",
+    "status": "completed",
+    "createdAt": "2026-12-04T15:00:00.000Z"
+  },
+  {
+    "id": "req-10",
+    "title": "Increase upload size limit for support exports",
+    "requester": "Noah Vance",
+    "urgency": 6,
+    "priority": "medium",
+    "status": "in-progress",
+    "createdAt": "2026-12-04T11:50:00.000Z"
+  },
+  {
+    "id": "req-11",
+    "title": "Grant read access to analytics warehouse",
+    "requester": "Priya Patel",
+    "urgency": 4,
+    "priority": "medium",
+    "status": "open",
+    "createdAt": "2026-12-03T19:20:00.000Z"
+  },
+  {
+    "id": "req-12",
+    "title": "Replace docking station cable in room 4B",
+    "requester": "Liam O'Connor",
+    "urgency": 2,
+    "priority": "low",
+    "status": "open",
+    "createdAt": "2026-12-03T16:10:00.000Z"
+  },
+  {
+    "id": "req-13",
+    "title": "Audit S3 bucket permissions for public assets",
+    "requester": "Hannah Kim",
+    "urgency": 10,
+    "priority": "high",
+    "status": "in-progress",
+    "createdAt": "2026-12-03T13:35:00.000Z"
+  },
+  {
+    "id": "req-14",
+    "title": "Archive Q3 support ticket exports",
+    "requester": "Noah Vance",
+    "urgency": 1,
+    "priority": "low",
+    "status": "completed",
+    "createdAt": "2026-12-02T14:25:00.000Z"
+  },
+  {
+    "id": "req-15",
+    "title": "Add custom domain TLS certificate",
+    "requester": "Carlos Mendez",
+    "urgency": 7,
+    "priority": "medium",
+    "status": "open",
+    "createdAt": "2026-12-02T09:40:00.000Z"
+  }
+]
